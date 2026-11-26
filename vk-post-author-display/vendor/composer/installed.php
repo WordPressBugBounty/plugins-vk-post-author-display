@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => '__root__',
-        'pretty_version' => '1.28.2',
-        'version' => '1.28.2.0',
-        'reference' => '6c1e6163c4d85ec7e8abacc75ec1462818eec8c1',
+        'pretty_version' => '1.28.3',
+        'version' => '1.28.3.0',
+        'reference' => 'f8ccc38c236ae1529e4c786547a9fffe19642e13',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         '__root__' => array(
-            'pretty_version' => '1.28.2',
-            'version' => '1.28.2.0',
-            'reference' => '6c1e6163c4d85ec7e8abacc75ec1462818eec8c1',
+            'pretty_version' => '1.28.3',
+            'version' => '1.28.3.0',
+            'reference' => 'f8ccc38c236ae1529e4c786547a9fffe19642e13',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'vektor-inc/vk-admin' => array(
-            'pretty_version' => '0.8.1',
-            'version' => '0.8.1.0',
-            'reference' => '8c0e1c6a19520a0565192eb79fbda3217e1f54bd',
+            'pretty_version' => '0.8.3',
+            'version' => '0.8.3.0',
+            'reference' => '1f3016569fec08456ff261921794a7c521ccf766',
             'type' => 'library',
             'install_path' => __DIR__ . '/../vektor-inc/vk-admin',
             'aliases' => array(),

@@ -5,7 +5,7 @@ Tags: post,author
 Requires at least: 5.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.28.2
+Stable tag: 1.28.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -30,6 +30,14 @@ Display to Post Author Information Box on bottom of the contents.
 3. You can edit "Post author box title","Post list box title","Display post thumbnail image" and more...
 
 == Changelog ==
+
+= 1.28.3 =
+[ Spec Change ] Show the post type slug after each post type name in the "Display post types" setting on the settings screen.
+[ Security Fix ] Strengthen validation of category/tag color codes. Invalid 3/6-digit hex values now fall back to the default color instead of being saved as-is, and the validation is now actually applied on save. The color value is also properly escaped wherever it is displayed.
+[ Security Fix ] Add a permission check and input sanitization when saving the category/tag color, so that only users who can edit the term can change it.
+[ Security Fix ] Add permission checks and input sanitization when saving the profile picture and the "Don't display post author" setting. Add input sanitization when detecting the post type on admin screens.
+[ Security Fix ] Improve handling of password-protected content, output escaping, and admin screen detection in the bundled shared library.
+[ Security Fix ] Update vektor-inc/vk-admin from 0.8.1 to 0.8.3 to improve output escaping on the settings page and the dashboard widget, and update the Vektor,Inc. logo image shown below the banners.
 
 = 1.28.2 =
 [ Bug Fix ] Update vektor-inc/font-awesome-versions from 0.7.5 to 0.7.6, fixing Font Awesome icons not displaying in some server environments (e.g. AWS Bitnami)
